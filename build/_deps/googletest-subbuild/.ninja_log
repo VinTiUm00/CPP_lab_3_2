@@ -1,0 +1,21 @@
+# ninja log v6
+3997	4044	7830766392425159	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	4bf28fc562a3a7f
+4044	4110	7830766393093567	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	f0db3d89bbf564f5
+4044	4110	7830766393093567	CMakeFiles/googletest-populate-complete	f0db3d89bbf564f5
+3856	3904	7830766390997598	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	7228bd8790eaaa6f
+3951	3996	7830766391952912	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	bd2311fd5e69fd5
+1	50	7830766352491290	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	2ec98ab7460b0633
+3757	3808	7830766390029966	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	e2d1ec217edec610
+3904	3950	7830766391519489	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	cc9e36b3d4e562cf
+3856	3904	7830766390997598	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	7228bd8790eaaa6f
+50	3756	7830766389547872	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b7afc38369b9fe
+3757	3808	7830766390029966	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	e2d1ec217edec610
+4044	4110	7830766393093567	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	f0db3d89bbf564f5
+3808	3856	7830766390476797	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	9923a070f19a3ed7
+3808	3856	7830766390476797	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	9923a070f19a3ed7
+4044	4110	7830766393093567	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	f0db3d89bbf564f5
+3997	4044	7830766392425159	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	4bf28fc562a3a7f
+50	3756	7830766389547872	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b7afc38369b9fe
+3951	3996	7830766391952912	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	bd2311fd5e69fd5
+3904	3950	7830766391519489	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	cc9e36b3d4e562cf
+1	50	7830766352491290	C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	2ec98ab7460b0633

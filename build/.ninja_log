@@ -1,0 +1,14 @@
+# ninja log v6
+22	627	7830766736081186	gtests/CMakeFiles/gtests.dir/__/ip_filter.cpp.obj	50071b97b191737f
+19	635	7830766736022853	CMakeFiles/lab_2_1.dir/ip_filter.cpp.obj	c3e8299b18f75cb
+8	1129	7830766457210458	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	7ab6ebd35c579cb8
+13	1225	7830766457210458	gtests/CMakeFiles/gtests.dir/tests.cpp.obj	5c039fb034251873
+5	2491	7830766457210458	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	3c77886d12e67f3a
+635	716	7830766742221783	lab_2_1.exe	f86c68485cae2f13
+18	1360	7830766457370249	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	3bf5adae2bfc4c0c
+14	158	7830766736012854	lib/libgtest.a	b03e46dea47a42c6
+3	6473	7830766457210458	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	89fcf598a160affc
+158	249	7830766737433189	lib/libgmock.a	24a571b1f48634d9
+163	228	7830766737497460	lib/libgtest_main.a	ac31b17602a45876
+249	311	7830766738355003	lib/libgmock_main.a	b466a47dde745c07
+627	833	7830766742132383	gtests/gtests.exe	a65acd7fd7f2a05e
