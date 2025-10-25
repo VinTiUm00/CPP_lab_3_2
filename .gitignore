@@ -1,13 +1,19 @@
+# CMake build
 build/
 CMakeFiles/
 CMakeCache.txt
-*.dir/
+
+# Objects + executables
+*.o
 *.obj
 *.exe
-*.pdb
 *.dll
 *.so
-*.zip
-*.deb
+
+# Test artifacts
 Testing/
 CTestTestfile.cmake
+
+# Install artifacts
+*.zip
+*.deb
