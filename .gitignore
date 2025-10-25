@@ -1,0 +1,13 @@
+build/
+CMakeFiles/
+CMakeCache.txt
+*.dir/
+*.obj
+*.exe
+*.pdb
+*.dll
+*.so
+*.zip
+*.deb
+Testing/
+CTestTestfile.cmake

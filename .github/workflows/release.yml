@@ -9,101 +9,83 @@ on:
 jobs:
   build-linux:
     runs-on: ubuntu-latest
-    permissions: write-all
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: true
+
       - name: Install dependencies
         run: sudo apt-get update && sudo apt-get install -y cmake g++ libgtest-dev
+
       - name: Build GTest manually
         run: |
           cd /usr/src/gtest
           sudo cmake .
           sudo make
           sudo cp lib/*.a /usr/lib
+
       - name: Configure CMake
-        run: cmake . -DPATCH_VERSION=${{ github.run_number }}
-      - name: Building
-        run: cmake --build .
-      - name: Run tests
-        run: cmake --build . --target test
-      - name: Make pkg
-        run: cmake --build . --target package
-      - name: Upload Linux Artifact
-        uses: actions/upload-artifact@v4
+        run: cmake -B build -S . -DPATCH_VERSION=${{ github.run_number }}
+
+      - name: Build
+        run: cmake --build build --config Release
+
+      - name: Run Tests
+        run: ctest --test-dir build --output-on-failure
+
+      - name: Package Linux
+        run: |
+          cd build
+          zip ../ip_filter-${{ github.run_number }}-Linux.zip lab_2_1 || zip ../ip_filter-${{ github.run_number }}-Linux.zip Release/lab_2_1
+
+      - uses: actions/upload-artifact@v4
         with:
-          name: linux-package
-          path: ip_filter-1.0.${{ github.run_number }}-Linux.deb
+          name: linux-artifact
+          path: ip_filter-${{ github.run_number }}-Linux.zip
 
   build-windows:
     runs-on: windows-latest
-    permissions: write-all
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: true
+
       - name: Install vcpkg and gtest
         run: |
           git clone https://github.com/microsoft/vcpkg
           .\vcpkg\bootstrap-vcpkg.bat
           .\vcpkg\vcpkg install gtest
-      - name: Configure with CMake
-        run: |
-          cmake -B build -DPATCH_VERSION=${{ github.run_number }} -DCMAKE_TOOLCHAIN_FILE="vcpkg/scripts/buildsystems/vcpkg.cmake"
-      - name: Build project
+
+      - name: Configure CMake
+        run: cmake -B build -S . -DPATCH_VERSION=${{ github.run_number }} -DCMAKE_TOOLCHAIN_FILE="vcpkg/scripts/buildsystems/vcpkg.cmake"
+
+      - name: Build
         run: cmake --build build --config Release
-      - name: Run tests
-        run: ctest --test-dir build -C Release
-      - name: Create Windows ZIP package
-        run: |
-          mkdir ip_filter-windows
-          copy build\Release\ip_filter.exe ip_filter-windows\
-          Compress-Archive -Path ip_filter-windows -DestinationPath ip_filter-1.0.${{ github.run_number }}-Windows.zip
-      - name: Upload Windows Artifact
-        uses: actions/upload-artifact@v4
+
+      - name: Run Tests
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Package Windows
+        run: Compress-Archive -Path build\Release\lab_2_1.exe -DestinationPath ip_filter-${{ github.run_number }}-Windows.zip
+
+      - uses: actions/upload-artifact@v4
         with:
-          name: windows-package
-          path: ip_filter-1.0.${{ github.run_number }}-Windows.zip
+          name: windows-artifact
+          path: ip_filter-${{ github.run_number }}-Windows.zip
 
   create-release:
-    runs-on: ubuntu-latest
     needs: [build-linux, build-windows]
+    runs-on: ubuntu-latest
     permissions: write-all
     steps:
-      - name: Download Linux Artifact
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
-          name: linux-package
-      - name: Download Windows Artifact
-        uses: actions/download-artifact@v4
+          name: linux-artifact
+      - uses: actions/download-artifact@v4
         with:
-          name: windows-package
+          name: windows-artifact
+
       - name: Create Release
-        id: create_release
-        uses: actions/create-release@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.run_number }}
-          release_name: Release ${{ github.run_number }}
-          draft: false
-          prerelease: false
-      - name: Upload Linux Release Asset
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./ip_filter-1.0.${{ github.run_number }}-Linux.deb
-          asset_name: ip_filter-1.0.${{ github.run_number }}-Linux.deb
-          asset_content_type: application/vnd.debian.binary-package
-      - name: Upload Windows Release Asset
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./ip_filter-1.0.${{ github.run_number }}-Windows.zip
-          asset_name: ip_filter-1.0.${{ github.run_number }}-Windows.zip
-          asset_content_type: application/zip
+          tag_name: v${{ github.run_number }}
+          name: Release ${{ github.run_number }}
+          files: |
+            ip_filter-${{ github.run_number }}-Linux.zip
+            ip_filter-${{ github.run_number }}-Windows.zip
