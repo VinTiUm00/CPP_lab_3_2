@@ -58,9 +58,9 @@ int main()
             auto eq = [](auto &b1, auto &b2) -> bool {if(b2+1){return b1 == b2;} return true;};
             for (auto ip : data){
                 if (
-                eq(std::get<0>(ip), byte1) and
-                eq(std::get<1>(ip), byte2) and
-                eq(std::get<2>(ip), byte3) and
+                eq(std::get<0>(ip), byte1) &&
+                eq(std::get<1>(ip), byte2) &&
+                eq(std::get<2>(ip), byte3) &&
                 eq(std::get<3>(ip), byte4))
                     {res.push_back(ip);}
             }
@@ -90,9 +90,9 @@ int main()
             std::vector<std::tuple<int, int, int, int>> res;
             for (auto ip : data){
                 if (
-                std::get<0>(ip) == byte or
-                std::get<1>(ip) == byte or
-                std::get<2>(ip) == byte or
+                std::get<0>(ip) == byte ||
+                std::get<1>(ip) == byte ||
+                std::get<2>(ip) == byte ||
                 std::get<3>(ip) == byte)
                     {res.push_back(ip);}
             }
