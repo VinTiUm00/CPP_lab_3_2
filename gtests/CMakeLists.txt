@@ -13,6 +13,6 @@ FetchContent_MakeAvailable(googletest)
 
 include_directories(../header)
 
-add_executable(gtests tests.cpp "../ip_filter.cpp")
+add_executable(gtests tests.cpp "../src/ip_filter.cpp")
 target_include_directories(gtests PUBLIC ${CMAKE_SOURCE_DIR})
 target_link_libraries(gtests PUBLIC gtest gtest_main)

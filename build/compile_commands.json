@@ -1,9 +1,15 @@
 [
 {
   "directory": "C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build",
-  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -o CMakeFiles\\lab_2_1.dir\\ip_filter.cpp.obj -c C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\ip_filter.cpp",
-  "file": "C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\ip_filter.cpp",
-  "output": "CMakeFiles\\lab_2_1.dir\\ip_filter.cpp.obj"
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -o CMakeFiles\\lab_2_1.dir\\main.cpp.obj -c C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\main.cpp",
+  "file": "C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\main.cpp",
+  "output": "CMakeFiles\\lab_2_1.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -o CMakeFiles\\lab_2_1.dir\\src\\ip_filter.cpp.obj -c C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\src\\ip_filter.cpp",
+  "file": "C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\src\\ip_filter.cpp",
+  "output": "CMakeFiles\\lab_2_1.dir\\src\\ip_filter.cpp.obj"
 },
 {
   "directory": "C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build",
@@ -13,9 +19,9 @@
 },
 {
   "directory": "C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build",
-  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/gtests/../header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1 -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest/include -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest -g -std=gnu++17 -o gtests\\CMakeFiles\\gtests.dir\\__\\ip_filter.cpp.obj -c C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\ip_filter.cpp",
-  "file": "C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\ip_filter.cpp",
-  "output": "gtests\\CMakeFiles\\gtests.dir\\__\\ip_filter.cpp.obj"
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/gtests/../header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1 -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest/include -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest -g -std=gnu++17 -o gtests\\CMakeFiles\\gtests.dir\\__\\src\\ip_filter.cpp.obj -c C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\src\\ip_filter.cpp",
+  "file": "C:\\Users\\egor6\\ProjectC\\Prog_sem_3\\lab_2_1\\src\\ip_filter.cpp",
+  "output": "gtests\\CMakeFiles\\gtests.dir\\__\\src\\ip_filter.cpp.obj"
 },
 {
   "directory": "C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build",

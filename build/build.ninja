@@ -49,13 +49,21 @@ cmake_ninja_workdir = C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/
 
 build cmake_object_order_depends_target_lab_2_1: phony || .
 
-build CMakeFiles/lab_2_1.dir/ip_filter.cpp.obj: CXX_COMPILER__lab_2_1_unscanned_Debug C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/ip_filter.cpp || cmake_object_order_depends_target_lab_2_1
+build CMakeFiles/lab_2_1.dir/main.cpp.obj: CXX_COMPILER__lab_2_1_unscanned_Debug C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/main.cpp || cmake_object_order_depends_target_lab_2_1
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\lab_2_1.dir\ip_filter.cpp.obj.d
+  DEP_FILE = CMakeFiles\lab_2_1.dir\main.cpp.obj.d
   FLAGS = -g -std=gnu++17 -Wall -Wextra -pedantic -Werror
   INCLUDES = -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header
   OBJECT_DIR = CMakeFiles\lab_2_1.dir
   OBJECT_FILE_DIR = CMakeFiles\lab_2_1.dir
+
+build CMakeFiles/lab_2_1.dir/src/ip_filter.cpp.obj: CXX_COMPILER__lab_2_1_unscanned_Debug C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/src/ip_filter.cpp || cmake_object_order_depends_target_lab_2_1
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles\lab_2_1.dir\src\ip_filter.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -Wall -Wextra -pedantic -Werror
+  INCLUDES = -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header
+  OBJECT_DIR = CMakeFiles\lab_2_1.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab_2_1.dir\src
 
 
 # =============================================================================
@@ -65,7 +73,7 @@ build CMakeFiles/lab_2_1.dir/ip_filter.cpp.obj: CXX_COMPILER__lab_2_1_unscanned_
 #############################################
 # Link the executable lab_2_1.exe
 
-build lab_2_1.exe: CXX_EXECUTABLE_LINKER__lab_2_1_Debug CMakeFiles/lab_2_1.dir/ip_filter.cpp.obj
+build lab_2_1.exe: CXX_EXECUTABLE_LINKER__lab_2_1_Debug CMakeFiles/lab_2_1.dir/main.cpp.obj CMakeFiles/lab_2_1.dir/src/ip_filter.cpp.obj
   CONFIG = Debug
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
@@ -187,13 +195,13 @@ build gtests/CMakeFiles/gtests.dir/tests.cpp.obj: CXX_COMPILER__gtests_unscanned
   OBJECT_DIR = gtests\CMakeFiles\gtests.dir
   OBJECT_FILE_DIR = gtests\CMakeFiles\gtests.dir
 
-build gtests/CMakeFiles/gtests.dir/__/ip_filter.cpp.obj: CXX_COMPILER__gtests_unscanned_Debug C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/ip_filter.cpp || cmake_object_order_depends_target_gtests
+build gtests/CMakeFiles/gtests.dir/__/src/ip_filter.cpp.obj: CXX_COMPILER__gtests_unscanned_Debug C$:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/src/ip_filter.cpp || cmake_object_order_depends_target_gtests
   CONFIG = Debug
-  DEP_FILE = gtests\CMakeFiles\gtests.dir\__\ip_filter.cpp.obj.d
+  DEP_FILE = gtests\CMakeFiles\gtests.dir\__\src\ip_filter.cpp.obj.d
   FLAGS = -g -std=gnu++17
   INCLUDES = -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/gtests/../header -IC:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1 -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest/include -isystem C:/Users/egor6/ProjectC/Prog_sem_3/lab_2_1/build/_deps/googletest-src/googletest
   OBJECT_DIR = gtests\CMakeFiles\gtests.dir
-  OBJECT_FILE_DIR = gtests\CMakeFiles\gtests.dir\__
+  OBJECT_FILE_DIR = gtests\CMakeFiles\gtests.dir\__\src
 
 
 # =============================================================================
@@ -203,7 +211,7 @@ build gtests/CMakeFiles/gtests.dir/__/ip_filter.cpp.obj: CXX_COMPILER__gtests_un
 #############################################
 # Link the executable gtests\gtests.exe
 
-build gtests/gtests.exe: CXX_EXECUTABLE_LINKER__gtests_Debug gtests/CMakeFiles/gtests.dir/tests.cpp.obj gtests/CMakeFiles/gtests.dir/__/ip_filter.cpp.obj | lib/libgtest.a lib/libgtest_main.a lib/libgtest.a || lib/libgtest.a lib/libgtest_main.a
+build gtests/gtests.exe: CXX_EXECUTABLE_LINKER__gtests_Debug gtests/CMakeFiles/gtests.dir/tests.cpp.obj gtests/CMakeFiles/gtests.dir/__/src/ip_filter.cpp.obj | lib/libgtest.a lib/libgtest_main.a lib/libgtest.a || lib/libgtest.a lib/libgtest_main.a
   CONFIG = Debug
   FLAGS = -g
   LINK_LIBRARIES = lib/libgtest.a  lib/libgtest_main.a  lib/libgtest.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

@@ -11,9 +11,12 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include_directories(header)
 
-add_executable(${PROJECT_NAME}
-    ip_filter.cpp
+SET(SRC_FILES
+    main.cpp
+    src/ip_filter.cpp
 )
+
+add_executable(${PROJECT_NAME} ${SRC_FILES})
 
 if (WIN32)
     if (MSVC)
